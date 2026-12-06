@@ -1,4 +1,4 @@
-package iscteiul.ista.blackbattleship.selenium.membro2;
+package iscteiul.ista.blackbattleship.selenium.lei_130497;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.AfterEach;
