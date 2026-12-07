@@ -1,18 +1,19 @@
-package iscteiul.ista.blackbattleship.selenium.membro2;
+package iscteiul.ista.blackbattleship.selenide.lei_130497;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
-import iscteiul.ista.blackbattleship.selenium.membro2.pages.UserStory18;
+import iscteiul.ista.blackbattleship.selenide.lei_130497.pages.UserStory18;
 
 import static org.junit.jupiter.api.Assertions.*;
+import static com.codeborne.selenide.Selenide.page;
 
-/** Teste de aceitação da US18 com Selenium. */
-class UserStory18Test extends iscteiul.ista.blackbattleship.selenium.membro2.SeleniumTestBase {
+/** Teste de aceitação da US18 com Selenide. */
+class UserStory18Test extends SelenideTestBase {
     /** Valida o critério de aceitação através da interface gráfica. */
     @Test
-    @DisplayName("US18 — Receber armas iniciais (Selenium)")
+    @DisplayName("US18 — Receber armas iniciais (Selenide)")
     void startsWithTwoBigMissiles() {
-        UserStory18 page = new UserStory18(driver);
+        UserStory18 page = page(UserStory18.class);
         page.startGuestRobotGame(nickname);
         assertEquals(2, page.initialMissiles(), "Devem existir dois mísseis grandes no início");
     }

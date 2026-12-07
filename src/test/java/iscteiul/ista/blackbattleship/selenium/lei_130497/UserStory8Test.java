@@ -1,4 +1,4 @@
-package iscteiul.ista.blackbattleship.selenium.membro2;
+package iscteiul.ista.blackbattleship.selenium.lei_130497;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
@@ -8,7 +8,7 @@ import iscteiul.ista.blackbattleship.selenium.membro2.pages.BoardGeometry;
 import static org.junit.jupiter.api.Assertions.*;
 
 /** Teste de aceitação da US08 com Selenium. */
-class UserStory8Test extends iscteiul.ista.blackbattleship.selenium.membro2.SeleniumTestBase {
+class UserStory8Test extends SeleniumTestBase {
     /** Valida o critério de aceitação através da interface gráfica. */
     @Test
     @DisplayName("US08 — Posicionamento automático da frota (Selenium)")
